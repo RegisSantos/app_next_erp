@@ -1,0 +1,17 @@
+.btnLogin {
+    color: #fff;
+    background-color: #aaa;
+    border: 1px solid #aaa;
+}
+
+.btnLogin:hover {
+    opacity: .7;
+}
+
+.fadeDuration {
+    transition-duration: 1500ms;
+}
+
+.selectLogin {
+    padding: .6rem;
+}
