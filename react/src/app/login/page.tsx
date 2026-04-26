@@ -28,7 +28,8 @@ export default function Login() {
       <main>
         <div
           id="container-login"
-          className="grid gap-4 justify-items-center items-center border border-gray-400 rounded-md bg-white p-8 text-gray-500 transition-opacity duration-700 opacity-100"
+          className="grid gap-4 justify-items-center items-center border border-gray-400 rounded-md bg-white p-8 text-gray-500
+                    transition-opacity duration-700 opacity-100"
           >
           <>
             { logo }
@@ -96,7 +97,8 @@ export default function Login() {
 
         <div
           id="container-rec-step-1"
-          className="grid gap-4 justify-items-center items-center border border-gray-400 rounded-md bg-white p-8 text-gray-500 transition-opacity duration-700 opacity-0 hidden"
+          className="grid gap-4 justify-items-center items-center border border-gray-400 rounded-md bg-white p-8 text-gray-500
+                    transition-opacity duration-700 opacity-0 hidden"
           >
           <Image
             className="dark:invert mt-2"
